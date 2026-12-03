@@ -1,1 +1,3 @@
 firmware/build
+*.FCBak
+hardware/.history/
